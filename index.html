@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VRArrow</title>
+<meta name="description" content="Jogo de arco e flecha em realidade virtual do ViniStudiosJK. A virtual reality archery game.">
+<meta property="og:title" content="VRArrow"><meta property="og:type" content="website">
+<link rel="icon" href="img/icone.png"><link rel="stylesheet" href="estilo.css"></head><body>
+<div class="largura topo"><span>ViniStudiosJK</span><div class="idiomas"><button type="button" data-para="pt" lang="pt-BR">Português</button><button type="button" data-para="en" lang="en">English</button></div></div>
+<picture class="capa"><source media="(max-width:44rem)" srcset="img/capa-celular.jpg" width="900" height="1286"><img src="img/capa.jpg" width="2000" height="600" alt="VRArrow"></picture>
+<main>
+<div class="largura" data-idioma="pt" lang="pt-BR">
+<h1>Eles vêm de todos os lados. Você tem um arco.</h1>
+<p class="lancamento">Em breve para Meta Quest 2, 3 e 3S.</p>
+<p>VRArrow é um jogo de arco e flecha em realidade virtual feito de corpo inteiro. Leve a mão às costas para pegar a flecha, encaixe na corda, puxe e solte. A força do tiro é a força da sua puxada.</p><p>A cada onda, corredores, arqueiros e lanceiros vêm de mais direções, até cercar você. Ouviu a corda de um arqueiro? Ative o foco, veja o mundo desacelerar e saia da frente da flecha.</p>
+<div class="cenas"><img src="img/cena1-pt.jpg" width="1280" height="720" loading="lazy" alt="Um corredor laranja avança pela floresta enquanto o arco está armado"><img src="img/cena2-pt.jpg" width="1280" height="720" loading="lazy" alt="O modo foco deixa o mundo azulado e em câmera lenta"><img src="img/cena3-pt.jpg" width="1280" height="720" loading="lazy" alt="A mão puxa uma flecha com inimigos por perto"><img src="img/cena4-pt.jpg" width="1280" height="720" loading="lazy" alt="A borda da visão brilha em laranja quando um inimigo está perto"></div>
+<h2>No jogo</h2>
+<ul class="pontos"><li>Arco com puxada, encaixe e vibração nas duas mãos</li><li>Modo foco com barra que se recarrega</li><li>Som 3D: passos, cordas e flechas passando ao seu lado</li><li>Ondas cada vez mais difíceis e recorde para bater</li><li>Instruções com um boneco que mostra cada gesto</li><li>Para destros e canhotos</li></ul>
+<h2 id="contato-pt">Contato e suporte</h2>
+<p>Dúvidas, problemas ou sugestões: <a href="mailto:magnuscabelos@gmail.com">magnuscabelos@gmail.com</a></p>
+<footer>Um jogo do ViniStudiosJK · <a href="privacidade.html">Política de privacidade</a></footer>
+</div>
+<div class="largura" data-idioma="en" lang="en">
+<h1>They come from every side. You have a bow.</h1>
+<p class="lancamento">Coming soon to Meta Quest 2, 3 and 3S.</p>
+<p>VRArrow is a full-body virtual reality archery game. Reach over your shoulder to grab an arrow, nock it, draw and release. The power of the shot is the power of your draw.</p><p>With every wave, runners, archers and spearmen come from more directions until you are surrounded. Heard a bowstring? Trigger focus, watch the world slow down and step out of the arrow's path.</p>
+<div class="cenas"><img src="img/cena1-en.jpg" width="1280" height="720" loading="lazy" alt="An orange runner charges through the forest while the bow is ready"><img src="img/cena2-en.jpg" width="1280" height="720" loading="lazy" alt="Focus mode turns the world blue and slows it down"><img src="img/cena3-en.jpg" width="1280" height="720" loading="lazy" alt="A hand draws an arrow with enemies nearby"><img src="img/cena4-en.jpg" width="1280" height="720" loading="lazy" alt="The edge of your vision glows orange when an enemy is close"></div>
+<h2>In the game</h2>
+<ul class="pontos"><li>Physical nocking and drawing, with haptics in both hands</li><li>Focus mode with a recharging meter</li><li>3D sound: footsteps, bowstrings and arrows whistling past</li><li>Ever harder waves and a high score to beat</li><li>Instructions with a mannequin that shows every move</li><li>Right- and left-handed play</li></ul>
+<h2 id="contato-en">Contact and support</h2>
+<p>Questions, problems or suggestions: <a href="mailto:magnuscabelos@gmail.com">magnuscabelos@gmail.com</a></p>
+<footer>A game by ViniStudiosJK · <a href="privacidade.html#en">Privacy policy</a></footer>
+</div>
+</main>
+<script>
+function idioma(l){document.querySelectorAll('[data-idioma]').forEach(function(e){e.hidden=e.dataset.idioma!==l});document.querySelectorAll('[data-para]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.para===l)});document.documentElement.lang=l==='pt'?'pt-BR':'en'}
+document.querySelectorAll('[data-para]').forEach(function(b){b.onclick=function(){idioma(b.dataset.para);history.replaceState(null,'','#'+b.dataset.para)}});
+idioma(location.hash==='#en'?'en':location.hash==='#pt'?'pt':(navigator.language||'').toLowerCase().indexOf('pt')===0?'pt':'en');
+</script>
+</body></html>
