@@ -22,3 +22,7 @@ footer{border-top:1px solid var(--linha);margin-top:4rem;padding:1.6rem 0 2.4rem
 hr{border:0;border-top:1px solid var(--linha);margin:3.2rem 0 0}
 [hidden]{display:none!important}
 @media(max-width:44rem){.cenas,.pontos{grid-template-columns:1fr}}
+
+.redes{display:flex;flex-wrap:wrap;gap:.75rem}
+.redes a{padding:.7rem 1.3rem;border:2px solid currentColor;border-radius:.4rem;text-decoration:none;font-weight:700}
+.redes a:hover{text-decoration:underline}
